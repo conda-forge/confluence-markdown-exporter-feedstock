@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: 5.7.0
+  version: "5.8.0"
 
 package:
   name: confluence-markdown-exporter
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/confluence-markdown-exporter/confluence_markdown_exporter-${{ version }}.tar.gz
-  sha256: 882ec4ed40fb438e2de626351bc1553d3c899c37ad2c84b3688aaee319086242
+  sha256: 1522011e2afd1a73369a9a3bb18cfe89c368f7dfc3a44509ce2d92f5204ce4b8
 
 build:
   number: 0
